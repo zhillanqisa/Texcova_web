@@ -1,0 +1,13 @@
+{
+  "name": "texcova-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --define:UJI=false --outfile=../app.js",
+    "uji": "esbuild src/main.js --bundle --format=iife --target=es2020 --define:UJI=true --outfile=../app.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
